@@ -2,13 +2,15 @@
 
 一款基于 **Expo + React Native** 的多功能移动应用，集笔记、任务、片段、记账、画布与设置于一体，采用赛博朋克风格 UI，支持富文本、图片、录音、附件与子页面等丰富内容块。
 
-![笔记首页](docs/img/笔记首页.jpg)
-![笔记内容页](docs/img/笔记内容页.jpg)
-![任务页面](docs/img/任务页面.jpg)
-![片段页面](docs/img/片段页面.jpg)
-![记账页面](docs/img/记账页面.jpg)
-![画布页面](docs/img/画布页面.jpg)
-![设置页面](docs/img/设置页面.jpg)
+<p align="center">
+  <img src="docs/img/笔记首页.jpg" width="280" alt="笔记首页" />
+  <img src="docs/img/笔记内容页.jpg" width="280" alt="笔记内容页" />
+  <img src="docs/img/任务页面.jpg" width="280" alt="任务页面" />
+  <img src="docs/img/片段页面.jpg" width="280" alt="片段页面" />
+  <img src="docs/img/记账页面.jpg" width="280" alt="记账页面" />
+  <img src="docs/img/画布页面.jpg" width="280" alt="画布页面" />
+  <img src="docs/img/设置页面.jpg" width="280" alt="设置页面" />
+</p>
 
 ---
 
