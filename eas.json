@@ -1,0 +1,33 @@
+{
+  "cli": {
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_USE_LEGACY_EXPORT": "0"
+      },
+      "resourceClass": "medium"
+    },
+    "production": {
+      "android": {
+        "buildType": "app-bundle"
+      },
+      "env": {
+        "EXPO_USE_LEGACY_EXPORT": "0"
+      },
+      "resourceClass": "medium"
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}
